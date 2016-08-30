@@ -1,4 +1,4 @@
-****************************************************************************************************************************Welcome to the super-awesome-txt-classifier wiki!
+Welcome to the super-awesome-txt-classifier wiki!
 
 This is not for usage instructions. If you want to know how to use this system please see the README that is apart of this repositories source.
 
