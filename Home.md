@@ -4,4 +4,4 @@ This is not for usage instructions. If you want to know how to use this system p
 
 If you want to learn more about what this system is for and how it operates the please read on!
 ****************************************************************************************************************************
-This project is a distributed version of a Naive Bayes text classifier built with Scala and Spark. 
+This project is a distributed version of a Naive Bayes text classifier built with Scala and Spark. The Naive Bayes algorithm is frequently used in Machine Learning problems for three main reasons. The first reason is it's an extremely simple algorithm leading to ease of implementation and maintenance. The second is that Naive Bayes is computationally efficient, often classifying much faster than more intensive approaches. The third is that despite it's simplicity it's accuracy can match or beat more complicated classifiers for some kinds of problems, in particular it performs well in the Natural Language domain.
